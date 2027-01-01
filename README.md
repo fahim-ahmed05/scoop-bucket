@@ -27,6 +27,7 @@ This bucket includes the following manifests:
 | **MrRSS** | A modern, cross-platform desktop RSS reader. | `scoop install mrrss` | [📄](https://github.com/fahim-ahmed05/scoop-bucket/blob/master/bucket/mrrss.json) | [🌐](https://github.com/DevXDojo/MrRSS) | [🔗](https://github.com/DevXDojo/MrRSS/releases) |
 | **Play** | A simple and lightweight media player for Windows. | `scoop install play` | [📄](https://github.com/fahim-ahmed05/scoop-bucket/blob/master/bucket/play.json) | [🌐](https://github.com/mustafachyi/Play) | [🔗](https://github.com/mustafachyi/Play/releases) |
 | **SimpleX Chat** | A secure and private messaging application. | `scoop install simplex-chat` | [📄](https://github.com/fahim-ahmed05/scoop-bucket/blob/master/bucket/simplex-chat.json) | [🌐](https://github.com/simplex-chat/simplex-chat) | [🔗](https://github.com/simplex-chat/simplex-chat/releases) |
+| **SwiftPad** | Fast Notepad++ alternative for Windows, made in Rust | `scoop install swiftpad` | [📄](https://github.com/fahim-ahmed05/scoop-bucket/blob/master/bucket/swiftpad.json) | [🌐](https://github.com/888slln/SwiftPad) | [🔗](https://github.com/888slln/SwiftPad/releases) |
 
 ## Installation
 

@@ -1,0 +1,30 @@
+{
+    "version": "0.10.1",
+    "description": "Fast Notepad++ alternative for Windows, made in Rust. Runs many Notepad++ plugins, opens in about 30 ms and handles very large files.",
+    "homepage": "https://github.com/888slln/SwiftPad",
+    "license": "MIT",
+    "notes": "Settings, recent files and remembered tabs are stored in '%LOCALAPPDATA%\\SwiftPad'. Run 'SwiftPad.exe --register' to add SwiftPad to Windows 'Open with' for text files.",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/888slln/SwiftPad/releases/download/v0.10.1/SwiftPad-x64.zip",
+            "hash": "3473edeed9dceb883aa61ec51d237eb198ad17391b0423a0c31c235bfc472fd9",
+            "extract_dir": "SwiftPad"
+        }
+    },
+    "bin": "SwiftPad.exe",
+    "shortcuts": [
+        [
+            "SwiftPad.exe",
+            "SwiftPad"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/888slln/SwiftPad/releases/download/v$version/SwiftPad-x64.zip",
+                "extract_dir": "SwiftPad"
+            }
+        }
+    }
+}
